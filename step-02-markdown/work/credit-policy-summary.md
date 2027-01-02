@@ -20,7 +20,7 @@ Below, "the Owner" means Amira, Owner and Managing Director. The number in brack
 
 ## Holds
 
-- Place an account on hold when either any invoice is more than 60 days overdue, or the balance is more than 10 percent over the credit limit (4.1)
+- Place an account on hold when either any invoice is 60 days or more overdue, or the balance is more than 10 percent over the credit limit (4.1, 5.1)
 - While an account is on hold, deliver no new orders on credit (4.2)
 - The Credit Controller proposes a hold and the Finance Manager approves it. If the customer's limit is above 10,000, tell the Owner the same day (4.3)
 - Only the Finance Manager may lift a hold, and only when the cause is cleared or a written payment plan is agreed (4.4)
